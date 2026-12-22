@@ -1,22 +1,22 @@
 ---
-title: Опыт работы
+title: Work Experience
 experiences:
   - company: "Ardecs"
     company_url: "https://www.ardecs.com/?lang=ru"
-    customer: "Аутстафф"
+    customer: "Outstaffing"
     role: "Lead Software Engineer"
-    description: "Разработка цифровых сервисов для малого и микро-бизнеса"
-    startDate: "Январь 2023"
-    endDate: "Настоящее время"
+    description: "Development of digital services for small and micro businesses"
+    startDate: "January 2023"
+    endDate: "Present"
     content: |
-      Разработка и поддержка сервисов для облегчения работы малого бизнеса (заказы справок, оформление электронных доверенностей).
-      Техническое управление командой из 4 человек: формирование технического беклога, проведение собеседование и ассесментов, проработка и оценка решений, отслеживание метрик по техническим стандартам
+      Development and maintenance of services that simplify operations for small businesses (certificate requests, issuing electronic powers of attorney).
+      Technical management of a team of 4: forming the technical backlog, conducting interviews and assessments, designing and reviewing solutions, tracking metrics against technical standards
     keyAchievements:
-      - Миграция на последние версии Java (Java 8/11 -> Java 21/25)
-      - Курировал и частично занимался процессом разделения крупного-коммунального модуля на отдельные модули
-      - Написание и поддержка части Ansible скриптов, которые использовались для развертывания приложений на среды
-      - Проведение технических интервью для новых кандидатов и менторинг коллег. За полтора года провел 60+ интервью кандидатов уровня Middle/Senior. Онбордил двух человек
-      - Перевел часть сервисов с Mesos на Kubernetes в рамках общего перехода на Kubernetes в рамках Банка
+      - Migration to the latest Java versions (Java 8/11 -> Java 21/25)
+      - Curated and partially drove the process of splitting a large shared module into separate modules
+      - Wrote and maintained part of the Ansible scripts used to deploy applications to environments
+      - Conducted technical interviews for new candidates and mentored colleagues. Held 60+ Middle/Senior-level candidate interviews over a year and a half. Onboarded two people
+      - Migrated part of the services from Mesos to Kubernetes as part of the bank-wide move to Kubernetes
     technologiesUsed:
       - Java 21
       - Spring Boot
@@ -27,15 +27,15 @@ experiences:
   - company: "Ardecs"
     company_url: "https://www.ardecs.com/?lang=ru"
     role: "Lead Software Engineer"
-    description: "Небольшой проект по реализации сервис транскрибации"
-    startDate: "Август 2025"
-    endDate: "Октябрь 2025"
+    description: "A small project implementing an audio transcription service"
+    startDate: "August 2025"
+    endDate: "October 2025"
     content: |
-      Проект в стиле стартапа. Сервис транскрибации аудиозаписей с последующей отправкой текста на индексацию в векторную БД для последующего RAG-а
+      A startup-style project. An audio transcription service that sends the resulting text for indexing into a vector database for subsequent RAG
     keyAchievements:
-      - Реализовал FastAPI сервис для приема и сохранения аудиозаписей
-      - Реализовал микросервис для транскрибации с использование локальной модели Whisper (через библиотеку whisperx)
-      - Реализовал простой RAG на основе PGVector и LangGraph
+      - Implemented a FastAPI service for receiving and storing audio recordings
+      - Implemented a transcription microservice using a local Whisper model (via the whisperx library)
+      - Built a simple RAG based on PGVector and LangGraph
     technologiesUsed:
       - Python 3
       - FastAPI
@@ -45,30 +45,30 @@ experiences:
 
   - company: "Ardecs"
     company_url: "https://www.ardecs.com/?lang=ru"
-    customer: "Аутстафф"
+    customer: "Outstaffing"
     role: "Lead Software Engineer"
-    description: "Разработка кеширующего слоя над банковской АБС"
-    startDate: "Сентябрь 2020"
-    endDate: "Январь 2023"
+    description: "Development of a caching layer on top of a bank's core banking system (ABS)"
+    startDate: "September 2020"
+    endDate: "January 2023"
     content: |
-      Проект от одного крупного банка в России. Основная цель проекта - оптимизация производительности банковской АБС.
-      Сама система довольно древняя, вся бизнес логика в ней написана на разных диалектах языка IBM RPG. В рамках выполнения
-      проекта архитекторами было принято решение о разделении потоков чтения/записи и разработке глобального 
-      слои поверх АБС-ки. По сути, CQRS в большом масштабе. Все операции записи уходили на АБС напрямую. 
-      Высоконагруженные операции на чтение уходили в новую систему. В разработанной системе были реализованы точно
-      такие алгоритмы расчетов как в АБС, только на языке Java и микросервисным подходом.
+      A project for one of the large banks in Russia. The main goal of the project was optimizing the performance of the bank's automated banking system (ABS).
+      The system itself is quite legacy, with all business logic written in various dialects of the IBM RPG language. As part of the project,
+      the architects decided to separate read/write flows and build a global layer on top of the ABS.
+      Essentially, CQRS at a large scale. All write operations went directly to the ABS.
+      High-load read operations were routed to the new system. The developed system implemented exactly the same calculation
+      algorithms as in the ABS, but in Java and with a microservices approach.
     keyAchievements:
       - |
-        Разработка и дизайн микросервисов совместно с аналитиками и архитекторами
+        Design and development of microservices together with analysts and architects
           - MongoDB + Spring Boot
-          - Apache Kafka - для трансфера данных из DB2 в Mongo
-          - Разработка сервисов под IBM WebSphere для бесшовной интеграции нашей системы с системами-потребителями
+          - Apache Kafka - for transferring data from DB2 to Mongo
+          - Developing services for IBM WebSphere to seamlessly integrate our system with consumer systems
       - |
-        Упрощение процесса разработки
-          - Создание общих библиотек, которые использовались в нескольких проектах в рамках организации
-          - Создание генератора микросервисов на основе groovy и mustache шаблонов
-      - Проведение технических интервью для новых кандидатов и менторинг коллег
-      - Внедрение aggregation pipeline (Mongo), что позволило перенести часть сложной логики агрегации на уровень БД и поднять rps у сервисов
+        Simplifying the development process
+          - Creating shared libraries used across several projects within the organization
+          - Building a microservice generator based on groovy and mustache templates
+      - Conducted technical interviews for new candidates and mentored colleagues
+      - Introduced aggregation pipelines (Mongo), which allowed moving part of the complex aggregation logic to the DB level and increasing the services' RPS
     technologiesUsed:
       - Java 11
       - Spring Boot
@@ -77,27 +77,27 @@ experiences:
 
   - company: "Ardecs"
     company_url: "https://www.ardecs.com/?lang=ru"
-    customer: "Аутстафф"
+    customer: "Outstaffing"
     role: "Middle & Senior Software Engineer"
-    description: "Разработка системы/портала для публикации научных трудов / статей для крупного зарубежного издательства"
-    startDate: "Август 2014"
-    endDate: "Сентябрь 2020"
+    description: "Development of a system/portal for publishing scientific papers/articles for a large foreign publisher"
+    startDate: "August 2014"
+    endDate: "September 2020"
     content: |
-      Проект по разработке системы/портала для публикации научных трудов / статей для крупного зарубежного издательства.
-      Портал предоставлял возможность научным сотрудникам и авторам добавлять свои статьи, просматривать метаинформации по ним (список авторов и соавторов,
-      даты публикации, текущий статус), приглашать коллег и соавторов.
+      A project to develop a system/portal for publishing scientific papers/articles for a large foreign publisher.
+      The portal allowed researchers and authors to add their articles, view meta-information about them (lists of authors and co-authors,
+      publication dates, current status), and invite colleagues and co-authors.
 
-      Были реализованы бизнес процессы по оплате публикации по разным правилам в зависимости от институтов и лицензий
-      Дополнительно были реализован портал для поддержки и менеджеров с возможностью конфигурирования основного приложения
+      Business processes for publication payments were implemented with different rules depending on institutions and licenses.
+      Additionally, a support and manager portal was built with the ability to configure the main application
 
-      На проекте было около 15-20 микросервисов с бизнес логикой на Java, все разворачивалось на инфраструктуре AWS (EC2).
-      Многонациональная команда из 25+ человек (Россия/США/Шри-Ланка), использовали SAFe, все общение велось на английском.
+      The project had around 15-20 microservices with business logic in Java, all deployed on AWS infrastructure (EC2).
+      A multinational team of 25+ people (Russia/USA/Sri Lanka), we used SAFe, and all communication was conducted in English.
     keyAchievements:
-      - Разработка и поддержка сервисов (~ 15 сервисов)
-      - Был лидом небольшой подкоманды из 3 человек
-      - Настройка CI пайплайнов для автоматизации тестов с использованием Docker и Jenkins
-      - Миграция с legacy сервисов на современный по тем временам стек (Spring 3.x -> Spring Boot 2.2 / WebFlux)
-      - Проработка архитектуры для части сервисов в месте аналитиками и архитекторами
+      - Development and maintenance of services (~15 services)
+      - Led a small sub-team of 3 people
+      - Set up CI pipelines to automate testing using Docker and Jenkins
+      - Migrated legacy services to what was then a modern stack (Spring 3.x -> Spring Boot 2.2 / WebFlux)
+      - Designed the architecture for part of the services together with analysts and architects
     technologiesUsed:
       - Java 8
       - Spring Boot
@@ -108,13 +108,13 @@ experiences:
   - company: "Ardecs"
     company_url: "https://www.ardecs.com/?lang=ru"
     role: "Junior Software Engineer"
-    description: "Разработка системы для автоматизации процессов локальной типографии"
-    startDate: "Май 2012"
-    endDate: "Август 2014"
+    description: "Development of a system to automate the processes of a local printing house"
+    startDate: "May 2012"
+    endDate: "August 2014"
     content: |
-      Небольшая местная типография в городе Ижевске. Делали для компании портал приема и ведения заказов. 
-      Система позволяла создавать довольно сложные заказы с несколькими этапами и шагами в каждом этапе. 
-      Был реализован свой модуль расчета финальной стоимости заказа в зависимости от выбранных шагов и материалов.
+      A small local printing house in the city of Izhevsk. We built an order intake and management portal for the company.
+      The system allowed creating fairly complex orders with multiple stages and steps within each stage.
+      A custom module was implemented to calculate the final order cost depending on the selected steps and materials.
     technologiesUsed:
       - Java 6/7
       - EJB
